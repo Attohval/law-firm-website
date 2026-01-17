@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Attorneys | Vtech & Co Chambers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet our experienced attorneys at Vtech & Co Chambers. Expert legal professionals specializing in corporate, criminal, and family law.">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e293b',
+            secondary: '#0f172a',
+            accent: '#fbbf24',
+            'accent-dark': '#d97706'
+          },
+          fontFamily: {
+            'serif': ['Georgia', 'Cambria', 'Times New Roman', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+<!-- Navbar -->
+<header class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      <div class="flex items-center space-x-2">
+        <i class="fas fa-balance-scale text-accent text-2xl"></i>
+        <h1 class="text-2xl font-bold text-primary">Vtech & Co</h1>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="index.html" class="text-gray-600 hover:text-accent transition-colors duration-200">Home</a>
+        <a href="about.html" class="text-gray-600 hover:text-accent transition-colors duration-200">About</a>
+        <a href="practice.html" class="text-gray-600 hover:text-accent transition-colors duration-200">Practice Areas</a>
+        <a href="attorneys.html" class="text-primary hover:text-accent transition-colors duration-200 font-medium">Attorneys</a>
+        <a href="contact.html" class="text-gray-600 hover:text-accent transition-colors duration-200">Contact</a>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <button class="md:hidden text-primary" id="mobile-menu-button">
+        <i class="fas fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="md:hidden hidden pb-4" id="mobile-menu">
+      <nav class="flex flex-col space-y-2">
+        <a href="index.html" class="text-gray-600 hover:text-accent transition-colors duration-200 py-2">Home</a>
+        <a href="about.html" class="text-gray-600 hover:text-accent transition-colors duration-200 py-2">About</a>
+        <a href="practice.html" class="text-gray-600 hover:text-accent transition-colors duration-200 py-2">Practice Areas</a>
+        <a href="attorneys.html" class="text-primary hover:text-accent transition-colors duration-200 font-medium py-2">Attorneys</a>
+        <a href="contact.html" class="text-gray-600 hover:text-accent transition-colors duration-200 py-2">Contact</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="bg-gradient-to-br from-primary via-secondary to-primary text-white py-16">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-5xl font-bold mb-4">Our Experienced Attorneys</h2>
+    <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+      Meet our team of dedicated legal professionals committed to providing exceptional legal services with integrity and expertise.
+    </p>
+  </div>
+</section>
+
+<!-- Attorneys Section -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Attorney 1 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="bg-gradient-to-br from-accent to-accent-dark h-64 flex items-center justify-center">
+          <i class="fas fa-user-tie text-6xl text-primary"></i>
+        </div>
+        <div class="p-8">
+          <h3 class="text-2xl font-bold text-primary mb-2">John Doe</h3>
+          <p class="text-accent font-semibold mb-4">Senior Partner</p>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            With over 15 years of experience in corporate law, John specializes in business formation, mergers & acquisitions, and corporate governance.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+              <i class="fab fa-linkedin-in text-xl"></i>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+              <i class="fas fa-envelope text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Attorney 2 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="bg-gradient-to-br from-accent to-accent-dark h-64 flex items-center justify-center">
+          <i class="fas fa-user-tie text-6xl text-primary"></i>
+        </div>
+        <div class="p-8">
+          <h3 class="text-2xl font-bold text-primary mb-2">Jane Smith</h3>
+          <p class="text-accent font-semibold mb-4">Criminal Law Specialist</p>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Jane brings 12 years of criminal defense experience, specializing in trial advocacy, appeals, and complex criminal litigation.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+              <i class="fab fa-linkedin-in text-xl"></i>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+              <i class="fas fa-envelope text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Attorney 3 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="bg-gradient-to-br from-accent to-accent-dark h-64 flex items-center justify-center">
+          <i class="fas fa-user-tie text-6xl text-primary"></i>
+        </div>
+        <div class="p-8">
+          <h3 class="text-2xl font-bold text-primary mb-2">Michael Brown</h3>
+          <p class="text-accent font-semibold mb-4">Corporate Lawyer</p>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Michael specializes in corporate transactions, compliance, and regulatory matters with 10 years of experience in corporate law.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+              <i class="fab fa-linkedin-in text-xl"></i>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+              <i class="fas fa-envelope text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional Attorneys -->
+    <div class="mt-16 grid md:grid-cols-2 gap-8">
+      <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
+        <div class="flex items-center mb-6">
+          <div class="bg-accent rounded-full w-16 h-16 flex items-center justify-center mr-4">
+            <i class="fas fa-user-tie text-primary text-2xl"></i>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-primary">Sarah Johnson</h3>
+            <p class="text-accent font-semibold">Family Law Attorney</p>
+          </div>
+        </div>
+        <p class="text-gray-600 leading-relaxed">
+          Specializing in divorce, child custody, adoption, and family dispute resolution with 8 years of dedicated experience.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
+        <div class="flex items-center mb-6">
+          <div class="bg-accent rounded-full w-16 h-16 flex items-center justify-center mr-4">
+            <i class="fas fa-user-tie text-primary text-2xl"></i>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-primary">David Wilson</h3>
+            <p class="text-accent font-semibold">Property Law Specialist</p>
+          </div>
+        </div>
+        <p class="text-gray-600 leading-relaxed">
+          Expert in property transactions, real estate law, and land disputes with comprehensive knowledge of property regulations.
+        </p>
+      </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="mt-16 bg-gradient-to-r from-primary to-secondary rounded-xl p-8 text-center text-white">
+      <h3 class="text-3xl font-bold mb-4">Ready to Work with Our Experts?</h3>
+      <p class="text-xl mb-6 text-gray-300">
+        Our experienced attorneys are ready to provide you with personalized legal solutions.
+      </p>
+      <a href="contact.html" class="bg-accent hover:bg-accent-dark text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-colors duration-200 shadow-lg inline-block">
+        <i class="fas fa-calendar-alt mr-2"></i>Schedule a Consultation
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-secondary text-white py-12">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center space-x-2 mb-4">
+          <i class="fas fa-balance-scale text-accent text-2xl"></i>
+          <h4 class="text-xl font-bold">Vtech & Co</h4>
+        </div>
+        <p class="text-gray-300 mb-4">
+          Providing professional legal services with integrity, excellence, and commitment to justice since 2004.
+        </p>
+        <div class="flex space-x-4">
+          <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="text-gray-400 hover:text-accent transition-colors duration-200">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h5 class="text-lg font-semibold mb-4">Quick Links</h5>
+        <ul class="space-y-2">
+          <li><a href="about.html" class="text-gray-300 hover:text-accent transition-colors duration-200">About Us</a></li>
+          <li><a href="practice.html" class="text-gray-300 hover:text-accent transition-colors duration-200">Practice Areas</a></li>
+          <li><a href="attorneys.html" class="text-gray-300 hover:text-accent transition-colors duration-200">Our Attorneys</a></li>
+          <li><a href="contact.html" class="text-gray-300 hover:text-accent transition-colors duration-200">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="text-lg font-semibold mb-4">Practice Areas</h5>
+        <ul class="space-y-2">
+          <li><a href="practice.html" class="text-gray-300 hover:text-accent transition-colors duration-200">Corporate Law</a></li>
+          <li><a href="practice.html" class="text-gray-300 hover:text-accent transition-colors duration-200">Criminal Law</a></li>
+          <li><a href="practice.html" class="text-gray-300 hover:text-accent transition-colors duration-200">Family Law</a></li>
+          <li><a href="practice.html" class="text-gray-300 hover:text-accent transition-colors duration-200">Property Law</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="text-lg font-semibold mb-4">Contact Info</h5>
+        <div class="space-y-2 text-gray-300">
+          <p><i class="fas fa-map-marker-alt mr-2"></i>123 Legal Street, Lagos, Nigeria</p>
+          <p><i class="fas fa-phone mr-2"></i>+234 000 000 0000</p>
+          <p><i class="fas fa-envelope mr-2"></i>info@vtechco.com</p>
+          <p><i class="fas fa-clock mr-2"></i>Mon - Fri: 9AM - 6PM</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+      <p class="text-gray-400">
+        © 2026 Vtech & Co Chambers. All rights reserved. | Designed with excellence for legal excellence.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Menu Script -->
+<script>
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileMenuButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+</body>
+</html>
