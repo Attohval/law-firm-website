@@ -48,8 +48,9 @@
       </nav>
 
       <!-- Mobile menu button -->
-      <button class="md:hidden text-primary" id="mobile-menu-button">
-        <i class="fas fa-bars text-xl"></i>
+      <button class="md:hidden text-primary relative" id="mobile-menu-button">
+        <i class="fas fa-bars text-xl hamburger-icon"></i>
+        <i class="fas fa-times text-xl close-icon hidden"></i>
       </button>
     </div>
 
@@ -273,9 +274,59 @@
 <script>
   const mobileMenuButton = document.getElementById('mobile-menu-button');
   const mobileMenu = document.getElementById('mobile-menu');
+  const hamburgerIcon = mobileMenuButton.querySelector('.hamburger-icon');
+  const closeIcon = mobileMenuButton.querySelector('.close-icon');
+  let isMenuOpen = false;
 
-  mobileMenuButton.addEventListener('click', () => {
+  function toggleMobileMenu() {
+    isMenuOpen = !isMenuOpen;
     mobileMenu.classList.toggle('hidden');
+
+    // Toggle icons
+    if (isMenuOpen) {
+      hamburgerIcon.classList.add('hidden');
+      closeIcon.classList.remove('hidden');
+    } else {
+      hamburgerIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+  }
+
+  function closeMobileMenu() {
+    if (isMenuOpen) {
+      isMenuOpen = false;
+      mobileMenu.classList.add('hidden');
+      hamburgerIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+  }
+
+  // Toggle menu when button is clicked
+  mobileMenuButton.addEventListener('click', (e) => {
+    e.stopPropagation(); // Prevent event bubbling
+    toggleMobileMenu();
+  });
+
+  // Close menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (isMenuOpen && !mobileMenu.contains(e.target) && !mobileMenuButton.contains(e.target)) {
+      closeMobileMenu();
+    }
+  });
+
+  // Close menu when a menu item is clicked
+  const menuLinks = mobileMenu.querySelectorAll('a');
+  menuLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      closeMobileMenu();
+    });
+  });
+
+  // Close menu on window resize (if user resizes to desktop view)
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 768) { // md breakpoint
+      closeMobileMenu();
+    }
   });
 </script>
 
